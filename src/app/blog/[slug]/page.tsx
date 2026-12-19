@@ -19,11 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = blogArticles.find((a) => a.slug === slug);
 
   if (!article) {
-    return { title: 'Article Not Found | Alvokor BioSolution' };
+    return { title: 'Article Not Found | Alvokor Bio' };
   }
 
   return {
-    title: `${article.title} | Alvokor BioSolution Blog`,
+    title: `${article.title} | Alvokor Bio Blog`,
     description: article.description,
     keywords: article.keywords.join(', '),
     openGraph: {
@@ -109,10 +109,10 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="mt-16 pt-8 border-t border-gray-200">
           <div className="bg-[#F5F7FA] rounded-lg p-8">
             <h3 className="text-xl font-bold text-[#333333] mb-4" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-              About Alvokor BioSolution
+              About Alvokor Bio
             </h3>
             <p className="text-[#666666] leading-relaxed mb-4">
-              Alvokor BioSolution is a GMP-certified B2B ingredient supplier serving cosmetic, pharmaceutical, 
+              Alvokor Bio is a GMP-certified B2B ingredient supplier serving cosmetic, pharmaceutical, 
               nutrition, and food sectors. We specialize in fermentation-derived biosynthetic ingredients 
               including ceramides, squalane, ectoine, hyaluronic acid, resveratrol, and GHK-Cu — 
               all backed by full regulatory documentation and dosage-form innovation.
