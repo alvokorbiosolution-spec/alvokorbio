@@ -353,7 +353,7 @@ export default function AlvokorProductsCatalog() {
                 Request Free Sample
               </Button>
             </Link>
-            <Link href="/Alvokorbio-Product-Catalogue-2026.pdf" target="_blank">
+            <Link href="/Alvokorbiosolution-Product-Catalogue-2026.pdf" target="_blank">
               <Button size="lg" variant="outline" className="border-white/30 text-white hover:bg-white/10 font-semibold px-8">
                 <Download className="mr-2 h-5 w-5" />
                 Download Full Catalog

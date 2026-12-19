@@ -59,13 +59,13 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'alvokor-product-portfolio-specifications-compliance',
-    title: 'Alvokor Bio Product Portfolio: Complete Specifications, CAS Numbers, and Multi-Market Compliance',
-    description: 'Complete Alvokor Bio product portfolio with 15 ingredients across cosmetic, pharma, nutrition, and food sectors. Full CAS numbers, specifications, and multi-market regulatory compliance documentation.',
+    title: 'Alvokor BioSolution Product Portfolio: Complete Specifications, CAS Numbers, and Multi-Market Compliance',
+    description: 'Complete Alvokor BioSolution product portfolio with 15 ingredients across cosmetic, pharma, nutrition, and food sectors. Full CAS numbers, specifications, and multi-market regulatory compliance documentation.',
     keywords: ['fermentation ingredient product portfolio', 'cosmetic pharma nutrition food ingredient supplier', 'ceramide CAS 100403-19-8 supplier', 'squalane CAS 111-01-3 fermentation', 'ectoine CAS 96702-03-3 cosmetic grade', 'sodium hyaluronate CAS 9067-32-7'],
     publishDate: '2026-08-25',
     category: 'Product Portfolio',
     readTime: '9 min',
-    imageAlt: 'Alvokor Bio product portfolio with CAS numbers and specifications',
+    imageAlt: 'Alvokor BioSolution product portfolio with CAS numbers and specifications',
     content: BLOG_CONTENT['alvokor-product-portfolio-specifications-compliance'],
   },
   {

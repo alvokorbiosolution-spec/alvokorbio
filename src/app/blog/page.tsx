@@ -29,7 +29,7 @@ export default function BlogPage() {
       <section className="relative bg-gradient-to-br from-[#A1BA80]/10 to-white py-24">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-[#333333] mb-4" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Alvokor Bio Blog
+            Alvokor BioSolution Blog
           </h1>
           <p className="text-lg text-[#666666] max-w-2xl mx-auto">
             Insights on biosynthetic ingredients, supply chain optimization, regulatory updates, 

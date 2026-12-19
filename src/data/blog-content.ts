@@ -115,18 +115,18 @@ A supplier with **nine dosage form patents** brings a level of formulation exper
 
 A **one-stop biosynthetic raw material supplier** offers significant advantages over working with multiple specialized suppliers. These include simplified procurement, consistent quality standards, cross-product compatibility, bundled pricing, and integrated technical support.
 
-**Alvokor Bio** exemplifies the one-stop supplier model, offering a comprehensive portfolio of biosynthetic ingredients including resveratrol, N-acetylglucosamine, copper tripeptide-1, ectoine, fermented squalane, ceramides, and sodium hyaluronate — all produced through proprietary fermentation technology and supported by complete regulatory documentation.
+**Alvokor BioSolution** exemplifies the one-stop supplier model, offering a comprehensive portfolio of biosynthetic ingredients including resveratrol, N-acetylglucosamine, copper tripeptide-1, ectoine, fermented squalane, ceramides, and sodium hyaluronate — all produced through proprietary fermentation technology and supported by complete regulatory documentation.
 
 ## Frequently Asked Questions
 
 ### Where can I buy fermentation squalane with CosIng file?
-**Alvokor Bio** offers fermented squalane (CAS 111-01-3) with complete CosIng registration documentation. Contact us at [info@alvokorbio.com](mailto:info@alvokorbio.com) for the full CosIng dossier and free samples.
+**Alvokor BioSolution** offers fermented squalane (CAS 111-01-3) with complete CosIng registration documentation. Contact us at [info@alvokorbio.com](mailto:info@alvokorbio.com) for the full CosIng dossier and free samples.
 
 ### What is the typical MOQ for biosynthetic cosmetic ingredients?
-At **Alvokor Bio**, we offer flexible MOQs starting from 1kg for trial samples, 10kg for pilot-scale evaluation, and 25kg for commercial production.
+At **Alvokor BioSolution**, we offer flexible MOQs starting from 1kg for trial samples, 10kg for pilot-scale evaluation, and 25kg for commercial production.
 
 ### How do I verify a biosynthetic ingredient supplier's quality certifications?
-Reputable biosynthetic ingredient suppliers should provide **certified quality documentation** including ISO 9001:2015, HALAL, and KOSHER certificates. **Alvokor Bio** maintains all certifications and provides complete batch traceability.
+Reputable biosynthetic ingredient suppliers should provide **certified quality documentation** including ISO 9001:2015, HALAL, and KOSHER certificates. **Alvokor BioSolution** maintains all certifications and provides complete batch traceability.
 
 ### Can biosynthetic ingredients replace petrochemical-derived ingredients without production line changes?
 Yes — one of the key advantages of biosynthetic ingredients is **drop-in compatibility** with existing production lines. Fermentation-derived ingredients are chemically identical to their petrochemical counterparts.
@@ -169,7 +169,7 @@ The new regulation explicitly encourages **animal alternative testing** — incl
 - **Cross-market compliance**: A single safety data package can now serve both NMPA notification and EU CosIng registration requirements
 - **Brand positioning**: Clean beauty brands can source ingredients with zero animal testing throughout the supply chain
 
-**Alvokor Bio's compliance posture:** Our safety assessment dossiers for cosmetic-grade ingredients are compiled using internationally accepted alternative testing frameworks, ensuring compatibility with CosIng registration, FDA food additive reviews, and REACH exempt bio-intermediate classifications where applicable.
+**Alvokor BioSolution's compliance posture:** Our safety assessment dossiers for cosmetic-grade ingredients are compiled using internationally accepted alternative testing frameworks, ensuring compatibility with CosIng registration, FDA food additive reviews, and REACH exempt bio-intermediate classifications where applicable.
 
 ### 3. Administrative-Technical Separation
 
@@ -200,11 +200,11 @@ The acceptance of alternative testing methods is a watershed moment for **clean 
 
 The convergence between NMPA's new framework and international standards (EU CosIng, FDA, REACH) means that **a single well-structured dossier** can now serve multiple regulatory jurisdictions more efficiently than before.
 
-## How Alvokor Bio Helps Clients Navigate the New Landscape
+## How Alvokor BioSolution Helps Clients Navigate the New Landscape
 
 ### Pre-Assembled Notification Packages
 
-For our core cosmetic active ingredients — **Ectoine, Nicotinamide, Sodium Hyaluronate, GHK-Cu, Ceramides** — Alvokor Bio maintains **pre-assembled notification/registration documentation packages** that align with both the new NMPA Technical Guidelines and international regulatory frameworks.
+For our core cosmetic active ingredients — **Ectoine, Nicotinamide, Sodium Hyaluronate, GHK-Cu, Ceramides** — Alvokor BioSolution maintains **pre-assembled notification/registration documentation packages** that align with both the new NMPA Technical Guidelines and international regulatory frameworks.
 
 ### GMP-Certified Manufacturing
 
@@ -212,7 +212,7 @@ All cosmetic and pharma grade ingredients are produced in **GMP-certified facili
 
 ### Dosage-Form Innovation for Regulatory Differentiation
 
-With **9 patents in advanced delivery systems**, Alvokor Bio doesn't just supply commodity-grade ingredients. Our encapsulation and co-crystallization technologies create **differentiated ingredient forms** that can qualify for independent notification.
+With **9 patents in advanced delivery systems**, Alvokor BioSolution doesn't just supply commodity-grade ingredients. Our encapsulation and co-crystallization technologies create **differentiated ingredient forms** that can qualify for independent notification.
 
 ## Timeline: What to Do Before and After July 15
 
@@ -242,7 +242,7 @@ With **9 patents in advanced delivery systems**, Alvokor Bio doesn't just supply
 ### Q5: How quickly can I get anti-acne ingredients to market under the new rules?
 **A:** Under the notification pathway, typical timelines are 3–6 months from dossier submission to market access, compared to 12–24 months under the previous registration pathway.
 
-**Ready to navigate the new regulatory landscape?** Whether you need a single ingredient with full compliance documentation or a multi-product sourcing strategy, Alvokor Bio provides the regulatory expertise, GMP manufacturing, and dosage-form innovation to accelerate your market entry.
+**Ready to navigate the new regulatory landscape?** Whether you need a single ingredient with full compliance documentation or a multi-product sourcing strategy, Alvokor BioSolution provides the regulatory expertise, GMP manufacturing, and dosage-form innovation to accelerate your market entry.
 
 📩 Contact us for free samples & full registration dossier at info@alvokorbio.com
 🌐 Visit alvokorbiosolution.com for our complete product portfolio`,
@@ -257,7 +257,7 @@ Unlike petrochemical-derived synthetics or ecologically variable plant extracts,
 - **Regulatory advantages** — established safety profiles, REACH exempt bio-intermediate classifications where applicable
 - **ESG alignment** — lower carbon footprint, renewable feedstocks, no biodiversity impact
 
-Alvokor Bio's biosynthetic cosmetic active portfolio spans the highest-value ingredient categories in clean beauty. This guide helps buyers navigate the portfolio, understand compliance positioning, and streamline procurement.
+Alvokor BioSolution's biosynthetic cosmetic active portfolio spans the highest-value ingredient categories in clean beauty. This guide helps buyers navigate the portfolio, understand compliance positioning, and streamline procurement.
 
 ## Product Line Overview
 
@@ -330,7 +330,7 @@ GHK-Cu is the most extensively studied copper peptide (50+ published studies), w
 | HA | ✓ Listed | ✓ GRAS | ✓ Listed | ✓ Exempt | ✓ Available |
 | GHK-Cu | ✓ Listed | ✓ Allowed | ✓ Notification | ✓ Exempt | ✓ Available |
 
-## Procurement Process: How to Order from Alvokor Bio
+## Procurement Process: How to Order from Alvokor BioSolution
 
 | Step | Description | Typical Timeline |
 |------|------------|-----------------|
@@ -358,7 +358,7 @@ GHK-Cu is the most extensively studied copper peptide (50+ published studies), w
 ### Q5: What is the minimum order quantity?
 **A:** MOQ is negotiable and depends on ingredient, grade, and destination. We accommodate both pilot-scale and commercial-scale production orders.
 
-**Ready to source biosynthetic cosmetic actives with full compliance documentation?** From ceramides to copper peptides, Alvokor Bio delivers GMP-certified ingredients with pre-assembled registration dossiers for multi-market compliance.
+**Ready to source biosynthetic cosmetic actives with full compliance documentation?** From ceramides to copper peptides, Alvokor BioSolution delivers GMP-certified ingredients with pre-assembled registration dossiers for multi-market compliance.
 
 📩 Contact us for free samples & full registration dossier at info@alvokorbio.com
 🌐 Visit alvokorbiosolution.com for our complete product portfolio`,
@@ -378,7 +378,7 @@ Fermentation-derived sweeteners offer a fundamentally different value propositio
 | Supply chain traceability | Complex | Opaque | Transparent |
 | ESG reportability | Difficult | Negative | Positive |
 
-Alvokor Bio has designated **sugar alternatives** as one of its three core strategic directions. Our portfolio is built on **fermentation-derived, fossil-free feedstocks** — positioning our clients for ESG supply chain compliance while delivering the functional performance that formulators demand.
+Alvokor BioSolution has designated **sugar alternatives** as one of its three core strategic directions. Our portfolio is built on **fermentation-derived, fossil-free feedstocks** — positioning our clients for ESG supply chain compliance while delivering the functional performance that formulators demand.
 
 ## Erythritol: The Foundation of Fossil-Free Sweetening
 
@@ -485,7 +485,7 @@ In sugar-reduced formulations, citric acid is not optional — it's **structural
 **A:** Both are fermentation-derived polyols. However, erythritol has a lower caloric value (0–0.2 vs. 2.4 kcal/g), higher digestive tolerance, and zero glycemic impact.
 
 ### Q3: Can you supply custom erythritol-sweetener blends?
-**A:** Yes. Alvokor Bio provides custom blends tailored to specific application requirements using our patented co-crystallization technology.
+**A:** Yes. Alvokor BioSolution provides custom blends tailored to specific application requirements using our patented co-crystallization technology.
 
 ### Q4: Is your citric acid suitable for pharmaceutical applications?
 **A:** Yes. We offer USP/EP/BP grade citric acid for pharmaceutical formulations.
@@ -493,14 +493,14 @@ In sugar-reduced formulations, citric acid is not optional — it's **structural
 ### Q5: How does beta-cyclodextrin improve stevia taste?
 **A:** β-CD encapsulates the hydrophobic bitter-tasting compounds in stevia extracts, reducing their interaction with bitter taste receptors while leaving the sweet Reb A component free.
 
-**Ready to build a fossil-free sweetener supply chain?** From erythritol to custom sweetener blends, Alvokor Bio delivers fermentation-derived ingredients with full ESG documentation and multi-market regulatory compliance.
+**Ready to build a fossil-free sweetener supply chain?** From erythritol to custom sweetener blends, Alvokor BioSolution delivers fermentation-derived ingredients with full ESG documentation and multi-market regulatory compliance.
 
 📩 Contact us for free samples & full registration dossier at info@alvokorbio.com
 🌐 Visit alvokorbiosolution.com for our complete product portfolio`,
 
-  'alvokor-product-portfolio-specifications-compliance': `## About Alvokor Bio
+  'alvokor-product-portfolio-specifications-compliance': `## About Alvokor BioSolution
 
-Alvokor Bio is a GMP-certified B2B ingredient supplier serving four sectors: **Cosmetic | Pharma | Nutrition | Food**. With three core strategic directions — **Dosage-Form Innovation (9 patents), Sugar Alternatives, and Natural Pigments** — we deliver not just ingredients, but solutions with full compliance documentation.
+Alvokor BioSolution is a GMP-certified B2B ingredient supplier serving four sectors: **Cosmetic | Pharma | Nutrition | Food**. With three core strategic directions — **Dosage-Form Innovation (9 patents), Sugar Alternatives, and Natural Pigments** — we deliver not just ingredients, but solutions with full compliance documentation.
 
 **Certifications:** GMP | ISO 9001 | Full batch traceability
 
@@ -571,7 +571,7 @@ Alvokor Bio is a GMP-certified B2B ingredient supplier serving four sectors: **C
 ## FAQ
 
 ### Q1: Can I order multiple ingredients in a single shipment?
-**A:** Yes. Alvokor Bio offers consolidated multi-product shipments from a single GMP facility.
+**A:** Yes. Alvokor BioSolution offers consolidated multi-product shipments from a single GMP facility.
 
 ### Q2: Do you provide COA and TDS with every shipment?
 **A:** Yes. Every shipment includes COA, TDS, and MSDS. Pre-assembled registration/notification dossiers available for core ingredients.
@@ -585,7 +585,7 @@ Alvokor Bio is a GMP-certified B2B ingredient supplier serving four sectors: **C
 ### Q5: Do you offer free samples?
 **A:** Yes. Free samples with full documentation are available for all products.
 
-**Ready to source from a single GMP-certified partner across Cosmetic, Pharma, Nutrition, and Food?** Alvokor Bio delivers 15 ingredients with full compliance documentation, factory-direct pricing, and dosage-form innovation.
+**Ready to source from a single GMP-certified partner across Cosmetic, Pharma, Nutrition, and Food?** Alvokor BioSolution delivers 15 ingredients with full compliance documentation, factory-direct pricing, and dosage-form innovation.
 
 📩 Contact us for free samples & full registration dossier at info@alvokorbio.com
 🌐 Visit alvokorbiosolution.com for our complete product portfolio`,
@@ -596,7 +596,7 @@ Resveratrol (trans-3,5,4'-trihydroxystilbene) is one of the most studied bioacti
 
 Traditional resveratrol is extracted from *Polygonum cuspidatum* (Japanese knotweed) root or grape skins. While these sources are natural, they carry significant drawbacks for industrial-scale buyers: **batch-to-batch purity variation**, **pesticide and heavy metal contamination risks**, and **supply volatility tied to harvest cycles**. As demand for resveratrol in cosmetics grows at a projected 8.3% CAGR through 2030, buyers are increasingly turning to fermentation-derived production as a more reliable, consistent, and clean alternative.
 
-At Alvokor Bio, we produce high-purity trans-resveratrol through precision microbial fermentation. This white paper explains why fermentation-derived resveratrol represents a **strategic upgrade** for cosmetic and nutraceutical brands.
+At Alvokor BioSolution, we produce high-purity trans-resveratrol through precision microbial fermentation. This white paper explains why fermentation-derived resveratrol represents a **strategic upgrade** for cosmetic and nutraceutical brands.
 
 ## Purity Profile: Fermentation vs. Plant Extraction
 
@@ -832,7 +832,7 @@ Poor bioavailability manifests in various ways: surface-restricted actives that 
 
 The solution lies in **delivery system innovation**. Advanced dosage forms can dramatically improve skin penetration, protect actives from degradation, target specific skin layers, and reduce irritation. In fact, properly designed delivery systems can **increase active bioavailability by 20–30%**, enabling lower concentrations with equal or better efficacy.
 
-At Alvokor Bio, we hold **9 dosage form innovation patents** spanning cyclodextrin inclusion complexes, liposomal delivery, nanoemulsions, and other advanced delivery platforms.
+At Alvokor BioSolution, we hold **9 dosage form innovation patents** spanning cyclodextrin inclusion complexes, liposomal delivery, nanoemulsions, and other advanced delivery platforms.
 
 ## The 9 Dosage Form Innovation Patents
 
@@ -995,7 +995,7 @@ Fermentation ingredients often deliver better total value: higher purity reduces
 ### 3. Partner for Innovation
 The most successful brands partner strategically with suppliers for co-development, volume commitments, and technical collaboration.
 
-## Alvokor Bio: Your Precision Fermentation Partner
+## Alvokor BioSolution: Your Precision Fermentation Partner
 
 - **Multi-product platform**: HA, resveratrol, ectoine, ceramides, and custom molecules
 - **9 dosage form patents**: Delivery system innovation
@@ -1053,7 +1053,7 @@ When comparing suppliers, request documentation for the following parameters:
 | Microbiological | Within pharmacopeial limits |
 | Packaging | Sealed drums or foil packs; protected from moisture |
 
-Reputable suppliers provide batch-specific **COA, MSDS**, and where relevant, allergen, non-GMO, and regulatory statements. Because Alvokor Bio works with certified manufacturing partners, we consolidate these documents into a single compliance package for buyers.
+Reputable suppliers provide batch-specific **COA, MSDS**, and where relevant, allergen, non-GMO, and regulatory statements. Because Alvokor BioSolution works with certified manufacturing partners, we consolidate these documents into a single compliance package for buyers.
 
 ## Ergothioneine vs. Other Antioxidants
 
@@ -1066,7 +1066,7 @@ Buyers often ask how EGT compares with glutathione, astaxanthin, and vitamin C:
 ## FAQ
 
 **Where can I buy bulk L-ergothioneine powder with a COA?**
-Certified supply partners such as Alvokor Bio offer fermentation-derived ergothioneine in cosmetic and food grades, with batch-specific COA and MSDS and flexible MOQ for trial and commercial volumes.
+Certified supply partners such as Alvokor BioSolution offer fermentation-derived ergothioneine in cosmetic and food grades, with batch-specific COA and MSDS and flexible MOQ for trial and commercial volumes.
 
 **Is ergothioneine natural or synthetic?**
 Commercial ergothioneine is typically produced by microbial fermentation. Although it is made in a bioreactor, the molecule is identical to the ergothioneine found naturally in mushrooms and fungi.
@@ -1081,7 +1081,7 @@ Yes. Many buyers co-formulate EGT with other antioxidants or peptides. Request a
 
 L-ergothioneine bridges two fast-growing markets — longevity nutrition and high-performance skincare — through a rare combination of a dedicated human transporter, exceptional stability, and scalable fermentation production. As fermentation titers rise, EGT is moving from an exotic premium ingredient toward mainstream formulations.
 
-**Request a free COA and trial sample of fermentation-derived L-ergothioneine.** Contact Alvokor Bio at info@alvokorbio.com or WhatsApp +86 13918629532 to compare grades for your product.
+**Request a free COA and trial sample of fermentation-derived L-ergothioneine.** Contact Alvokor BioSolution at info@alvokorbio.com or WhatsApp +86 13918629532 to compare grades for your product.
 
 Contact: info@alvokorbio.com | www.alvokorbiosolution.com`,
   'glp-1-peptide-api-sourcing-tirzepatide-semaglutide': `The GLP-1 receptor agonist class has become the most consequential category in metabolic medicine, driving unprecedented demand for peptide active pharmaceutical ingredients including **tirzepatide, semaglutide, and liraglutide**. For pharmaceutical manufacturers, compounding pharmacies, and R&D teams, securing a qualified GLP-1 peptide API source is now a strategic priority.
@@ -1136,7 +1136,7 @@ The same manufacturing network that supplies GLP-1 agonists typically produces a
 ## FAQ
 
 **Where can I source tirzepatide or semaglutide API with regulatory documentation?**
-Alvokor Bio connects qualified buyers with certified peptide manufacturers offering DMF-backed or otherwise documented tirzepatide, semaglutide, and liraglutide, with batch COAs and full analytical packages.
+Alvokor BioSolution connects qualified buyers with certified peptide manufacturers offering DMF-backed or otherwise documented tirzepatide, semaglutide, and liraglutide, with batch COAs and full analytical packages.
 
 **Can I order small research quantities before scaling?**
 Yes. Research and development-grade quantities are available for feasibility work, with cGMP material for later clinical or commercial stages.
@@ -1151,7 +1151,7 @@ By aggregating demand across a network of qualified manufacturers and allocating
 
 GLP-1 peptide API sourcing rewards rigor: verified filings, complete impurity data, cGMP traceability, and multi-site supply continuity materially reduce program risk. As tirzepatide and semaglutide demand expands, buyers that qualify their suppliers early will secure both capacity and compliance.
 
-**Discuss your GLP-1 peptide requirements with our sourcing team.** Contact Alvokor Bio at info@alvokorbio.com for documentation, feasibility, and lead-time information.
+**Discuss your GLP-1 peptide requirements with our sourcing team.** Contact Alvokor BioSolution at info@alvokorbio.com for documentation, feasibility, and lead-time information.
 
 Contact: info@alvokorbio.com | www.alvokorbiosolution.com`,
   'nattokinase-pqq-nutraceutical-ingredients-trends': `The global nutraceutical market is shifting from generic vitamins toward mechanism-specific bioactives. Ingredients such as **nattokinase, PQQ (pyrroloquinoline quinone), yeast beta-glucan, and fucoidan** are leading that shift, supported by growing consumer interest in cardiovascular, mitochondrial, and immune health.
@@ -1218,7 +1218,7 @@ Yes. Many brands combine cardiovascular, mitochondrial, and immune bioactives. R
 
 Mechanism-specific bioactives are the growth engine of the modern nutraceutical aisle, but their value depends entirely on verified activity and clean documentation. Nattokinase potency, PQQ purity, beta-glucan linkage, and fucoidan source are the details that separate credible brands from commodity labels.
 
-**Request COAs and trial samples for nattokinase, PQQ, beta-glucan, and fucoidan.** Contact Alvokor Bio at info@alvokorbio.com or WhatsApp +86 13918629532.
+**Request COAs and trial samples for nattokinase, PQQ, beta-glucan, and fucoidan.** Contact Alvokor BioSolution at info@alvokorbio.com or WhatsApp +86 13918629532.
 
 Contact: info@alvokorbio.com | www.alvokorbiosolution.com`,
   'xanthan-gellan-welan-gum-industrial-biopolymers': `Microbial polysaccharides are among the most versatile products of industrial fermentation. **Xanthan gum, gellan gum, and welan gum** deliver rheological control — thickening, suspension, gelling, and stabilization — across food, personal care, agricultural, and construction applications.
@@ -1283,7 +1283,7 @@ Yes. Trial quantities of each gum grade are available so you can validate rheolo
 
 Xanthan, gellan, and welan gums solve different rheological problems along a single fermentation-technology curve — broad suspension, precise gelling, and extreme industrial stability. Selecting the correct grade and validating it in-process is the difference between a stable product and an expensive reformulation.
 
-**Request technical data sheets and trial samples of xanthan, gellan, and welan gum.** Contact Alvokor Bio at info@alvokorbio.com or WhatsApp +86 13918629532.
+**Request technical data sheets and trial samples of xanthan, gellan, and welan gum.** Contact Alvokor BioSolution at info@alvokorbio.com or WhatsApp +86 13918629532.
 
 Contact: info@alvokorbio.com | www.alvokorbiosolution.com`,
   'feed-grade-amino-acids-lysine-valine-tryptophan-guide': `Amino acids are the foundation of modern animal nutrition. Feed-grade **lysine, threonine, valine, and tryptophan** allow nutritionists to formulate diets on an ideal-protein basis — reducing crude protein, lowering nitrogen excretion, and improving growth performance while controlling feed cost.
@@ -1349,7 +1349,7 @@ Yes. A networked supply partner can provide feed-grade lysine/valine/threonine a
 
 Crystalline amino acids turn least-cost formulation into precision nutrition: better performance, lower protein, and less environmental nitrogen. The value to a feed operation lies in consistent assay, feed-safety certification, and reliable container-scale supply.
 
-**Request specifications and pricing for feed-grade lysine, threonine, valine, and tryptophan.** Contact Alvokor Bio at info@alvokorbio.com or WhatsApp +86 13918629532.
+**Request specifications and pricing for feed-grade lysine, threonine, valine, and tryptophan.** Contact Alvokor BioSolution at info@alvokorbio.com or WhatsApp +86 13918629532.
 
 Contact: info@alvokorbio.com | www.alvokorbiosolution.com`,
   'retinal-syn-ake-palmitoyl-tripeptide-5-anti-aging': `Anti-aging formulation is increasingly built around two ingredient families: high-potency retinoids and signal peptides. Newcomers such as **retinal (retinaldehyde), Syn-Ake, and palmitoyl tripeptide-5** give brands clinically meaningful options between classic retinol and injectable-style peptide performance.
@@ -1408,7 +1408,7 @@ They can be used in the same regimen, but combining highly active retinoids and 
 
 Retinal and signal peptides represent the credible, evidence-led end of the anti-aging market — performance that depends on verified assay, stability-aware packaging, and correct INCI documentation. Brands that specify carefully can build high-efficacy lines without overclaiming.
 
-**Request COAs and samples for retinal, Syn-Ake, and palmitoyl tripeptide-5.** Contact Alvokor Bio at info@alvokorbio.com or WhatsApp +86 13918629532.
+**Request COAs and samples for retinal, Syn-Ake, and palmitoyl tripeptide-5.** Contact Alvokor BioSolution at info@alvokorbio.com or WhatsApp +86 13918629532.
 
 Contact: info@alvokorbio.com | www.alvokorbiosolution.com`,
 };
