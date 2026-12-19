@@ -20,6 +20,7 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  serverExternalPackages: ['docx'],
 };
 
 export default withNextIntl(nextConfig);
